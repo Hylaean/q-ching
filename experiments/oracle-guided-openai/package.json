@@ -10,11 +10,11 @@
   },
   "dependencies": {
     "@q-ching/core": "*",
-    "openai": "^7.74.0"
+    "openai": "^7.80.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
